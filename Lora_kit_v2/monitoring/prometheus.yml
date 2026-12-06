@@ -1,0 +1,12 @@
+# Prometheus: add this under scrape_configs in prometheus.yml.
+# Change 192.168.1.50 to your gateway's address (shown on its Settings screen).
+# The instance label stays "soil-gateway", so the graphs carry on if the gateway's address changes.
+scrape_configs:
+  - job_name: soil_gateway
+    scrape_interval: 60s
+    scrape_timeout: 10s
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["192.168.1.50:80"]
+        labels:
+          instance: soil-gateway

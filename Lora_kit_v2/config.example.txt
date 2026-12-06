@@ -1,0 +1,9 @@
+{
+  "title": "Soil sensors",
+  "ssid": "YOUR_WIFI_NAME",
+  "pwd": "YOUR_WIFI_PASSWORD",
+  "hostname": "soil-gateway",
+  "timezone": 8,
+  "soilNodes": [],
+  "relays": []
+}

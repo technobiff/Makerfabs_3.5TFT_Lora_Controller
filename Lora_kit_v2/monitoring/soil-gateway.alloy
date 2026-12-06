@@ -1,0 +1,15 @@
+// Grafana Alloy: scrape the Lora_kit_v2 gateway once a minute.
+// Change 192.168.1.50 to your gateway's address (shown on its Settings screen), and point forward_to at
+// your own prometheus.remote_write component.
+// The instance label stays "soil-gateway", so the graphs carry on if the gateway's address changes.
+prometheus.scrape "soil_gateway" {
+  targets = [{
+    __address__ = "192.168.1.50:80",
+    instance    = "soil-gateway",
+  }]
+  job_name        = "soil_gateway"
+  metrics_path    = "/metrics"
+  forward_to      = [prometheus.remote_write.default.receiver]
+  scrape_interval = "60s"
+  scrape_timeout  = "10s"
+}

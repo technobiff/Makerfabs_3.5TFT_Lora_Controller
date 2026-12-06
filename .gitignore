@@ -1,0 +1,10 @@
+# Your own settings, with the Wi-Fi password: keep them off GitHub
+config.txt
+config.tmp
+config.old
+config.bad
+
+# Build output and editor files
+build/
+.DS_Store
+.vscode/

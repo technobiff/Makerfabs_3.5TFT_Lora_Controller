@@ -1,3 +1,13 @@
+> **About this fork**
+>
+> This is a fork of [Makerfabs/Makerfabs_3.5TFT_Lora_Controller](https://github.com/Makerfabs/Makerfabs_3.5TFT_Lora_Controller).
+> It adds [`Lora_kit_v2`](Lora_kit_v2), a rewrite of the `Lora_kit` gateway firmware for the LoRa Soil Monitoring &
+> Irrigation Kit. It builds with ESP32 Arduino core 3.x and current libraries, and adds a new touch interface, touch
+> calibration, Wi-Fi with Prometheus metrics and JSON, and relay/MOSFET box support. See
+> [Lora_kit_v2/README.md](Lora_kit_v2/README.md).
+>
+> Everything else below is Makerfabs' original documentation, unchanged. This fork isn't made or supported by Makerfabs.
+
 # Makerfas 3.5“ TFT Lora Controller
 
 ```c++
